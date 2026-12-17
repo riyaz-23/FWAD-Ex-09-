@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EX-09 Event Registration | Tech Summit 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand">TechPulse <span>2026</span></a>
+            <ul class="nav-links">
+                <li><a href="#details">Event Details</a></li>
+                <li><a href="#register" class="nav-cta">Register Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Annual Developer &amp; Design Conference</span>
+            <h1>Build, Prototype &amp; Ship Modern Web Apps</h1>
+            <p>Join designers, engineers, and product builders for hands-on sessions, live demos, and networking.</p>
+            <div class="hero-actions">
+                <a href="#register" class="btn btn-primary">Reserve Your Seat</a>
+                <a href="#details" class="btn btn-secondary">Explore Sessions</a>
+            </div>
+            <div class="meta-row">
+                <div class="meta-item">
+                    <strong>Date</strong>
+                    <span>October 24, 2026</span>
+                </div>
+                <div class="meta-item">
+                    <strong>Venue</strong>
+                    <span>Innovation Auditorium, Chennai</span>
+                </div>
+                <div class="meta-item">
+                    <strong>Pass</strong>
+                    <span>Free Student &amp; Pro</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="details" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Event Tracks &amp; Highlights</h2>
+                <p>Structured into three focused tracks from UI architecture to live deployment.</p>
+            </div>
+            <div class="grid-3">
+                <article class="card">
+                    <div class="icon-circle">01</div>
+                    <h3>UI Systems &amp; Auto Layout</h3>
+                    <p>Design responsive frames, column grids, and reusable component tokens before writing code.</p>
+                </article>
+                <article class="card">
+                    <div class="icon-circle">02</div>
+                    <h3>Frontend Engineering</h3>
+                    <p>Turn design specifications into accessible, responsive web interfaces with clean structure.</p>
+                </article>
+                <article class="card">
+                    <div class="icon-circle">03</div>
+                    <h3>Cloud &amp; Git Deployment</h3>
+                    <p>Version your project on GitHub and publish a live web link with confidence.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="section section-alt">
+        <div class="container form-layout">
+            <div class="form-intro">
+                <span class="badge">Limited Seats Available</span>
+                <h2>Register for TechPulse 2026</h2>
+                <p>Fill out your details to receive an instant confirmation pass and event schedule.</p>
+                <ul class="checklist">
+                    <li>Instant digital confirmation pass</li>
+                    <li>Access to all three workshop tracks</li>
+                    <li>Certificate of participation included</li>
+                </ul>
+            </div>
+
+            <form id="registrationForm" class="reg-card" novalidate>
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                    <small class="error-msg" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    <small class="error-msg" id="emailError"></small>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+                        <small class="error-msg" id="phoneError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="role">Role / Category *</label>
+                        <select id="role" name="role" required>
+                            <option value="">Select role</option>
+                            <option value="Student">Student</option>
+                            <option value="UI/UX Designer">UI/UX Designer</option>
+                            <option value="Developer">Developer</option>
+                            <option value="Educator">Educator</option>
+                        </select>
+                        <small class="error-msg" id="roleError"></small>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="track">Preferred Session Track *</label>
+                    <select id="track" name="track" required>
+                        <option value="">Choose a track</option>
+                        <option value="UI Systems & Auto Layout">UI Systems &amp; Auto Layout</option>
+                        <option value="Frontend Engineering">Frontend Engineering</option>
+                        <option value="Cloud & Git Deployment">Cloud &amp; Git Deployment</option>
+                    </select>
+                    <small class="error-msg" id="trackError"></small>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="agreeTerms" required>
+                    <label for="agreeTerms">I agree to the event guidelines and code of conduct. *</label>
+                    <small class="error-msg" id="termsError"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Complete Registration</button>
+
+                <div id="confirmationBox" class="confirmation-box" hidden>
+                    <h3>Registration Confirmed!</h3>
+                    <p id="confirmationText"></p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 TechPulse Event Registration | EX-09 Figma &amp; Web Lab</p>
+            <p class="footer-note">Designed with Figma frames, grids, and Auto Layout.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
